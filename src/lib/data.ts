@@ -189,4 +189,13 @@ export const sites: Site[] = [
     description:
       'Conduct four singing blobs. Machine learning fills in the harmony.',
   },
+  {
+    id: 'taktograf',
+    name: 'Taktograf',
+    url: 'https://taktograf-studio.twiggyrobin16.chatgpt.site/studio',
+    category: 'playful',
+    tags: ['rhythm', 'recording', 'sharing'],
+    description:
+      'Pass a device around to tap short rhythms, then play the named parts in sequence or share them as a musical postcard.',
+  },
 ];
